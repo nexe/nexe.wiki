@@ -18,6 +18,6 @@ exports.test = function test() {
 
 The output is surprisingly;
 ```
-Initiating module...
-It worked!
+    Initiating module...
+    It worked!
 ```
