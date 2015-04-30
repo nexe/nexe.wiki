@@ -13,7 +13,7 @@ And the contents of yourModule.js would be;
 ```javascript
     exports.test = function test() {
         console.log("It worked!");
-};
+    };
 ```
 
 The output is surprisingly;
